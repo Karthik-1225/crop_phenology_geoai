@@ -1,0 +1,13 @@
+parcel_id,crop_type,yield_anomaly_pct,pred_yield_anomaly_pct,abs_error_pct
+PARCEL_001,Cotton,-0.79,2.71,3.5
+PARCEL_002,Maize,-3.1,2.85,5.95
+PARCEL_003,Paddy,-15.36,-15.23,0.13
+PARCEL_004,Cotton,-2.3,-0.66,1.64
+PARCEL_005,Maize,1.66,1.3,0.36
+PARCEL_006,Paddy,-19.48,-17.36,2.12
+PARCEL_007,Cotton,2.63,-0.18,2.81
+PARCEL_008,Maize,7.41,2.49,4.92
+PARCEL_009,Paddy,-21.45,-13.5,7.95
+PARCEL_010,Cotton,-3.01,-3.68,0.67
+PARCEL_011,Maize,3.24,0.76,2.48
+PARCEL_012,Paddy,-9.56,-13.44,3.88
